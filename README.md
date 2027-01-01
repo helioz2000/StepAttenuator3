@@ -17,6 +17,7 @@ The following steps were taken to improve RF leakage:
 - Buried Stripline for RF traces outside RF shield box
 - Provision of RF shield boxes to be soldered to PCB
 - Greater VIA density around RF traces
+- RF shield box added around SMA connector pin
 
 ![PCB_V1.0](Doc/PCB_V1.0.png)  
 ![PAD_V1.0](Doc/PAD_V1.0.png)   
